@@ -46,3 +46,16 @@ a:focus-visible {
     outline: 3px solid currentColor;
     outline-offset: 4px;
 }
+
+.portada {
+    padding: 38px 0;
+    background-color: #dcecfb;
+    border-bottom: 1px solid #b9d5ed;
+}
+
+.materia {
+    color: #1f5482;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
