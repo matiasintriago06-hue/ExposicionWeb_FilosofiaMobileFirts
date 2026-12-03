@@ -89,3 +89,18 @@ h1 {
 .boton:focus-visible {
     outline-color: #142c47;
 }
+
+.seccion {
+    padding: 34px 0;
+}
+
+h2 {
+    margin-bottom: 8px;
+    font-size: 27px;
+    line-height: 1.2;
+}
+
+.entradilla {
+    color: #405770;
+    margin-bottom: 18px;
+}
