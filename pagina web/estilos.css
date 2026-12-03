@@ -41,3 +41,8 @@ nav a, .pie a {
     margin-right: 12px;
     color: white;
 }
+
+a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
