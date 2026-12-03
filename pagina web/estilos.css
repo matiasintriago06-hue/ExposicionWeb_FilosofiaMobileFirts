@@ -130,3 +130,12 @@ h2 {
 .demostracion {
     background-color: #eaf2fa;
 }
+
+.rangos, .integrantes {
+    padding-left: 22px;
+    margin: 14px 0 0;
+}
+
+.rangos li, .integrantes li {
+    margin-bottom: 5px;
+}
