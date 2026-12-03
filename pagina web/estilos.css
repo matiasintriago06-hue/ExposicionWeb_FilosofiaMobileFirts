@@ -104,3 +104,9 @@ h2 {
     color: #405770;
     margin-bottom: 18px;
 }
+
+/* Base móvil: las tarjetas empiezan apiladas. */
+.tarjetas {
+    display: flex;
+    flex-direction: column;
+}
