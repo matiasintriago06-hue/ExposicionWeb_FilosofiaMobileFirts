@@ -143,3 +143,26 @@ h2 {
 .pie {
     padding: 8px 0;
 }
+
+/* En una ventana más amplia caben dos tarjetas por fila. */
+@media (min-width: 640px) {
+    .barra {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    h1 {
+        font-size: 46px;
+    }
+
+    .tarjetas {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .tarjeta {
+        width: 48%;
+    }
+}
