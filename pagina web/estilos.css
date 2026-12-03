@@ -139,3 +139,7 @@ h2 {
 .rangos li, .integrantes li {
     margin-bottom: 5px;
 }
+
+.pie {
+    padding: 8px 0;
+}
