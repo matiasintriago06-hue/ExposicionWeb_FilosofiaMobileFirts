@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mobile First | Grupo 3</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
     <header class="cabecera" id="inicio">
         <div class="contenedor barra">
@@ -21,9 +23,10 @@
     <main>
         <section class="portada" aria-labelledby="titulo">
             <div class="contenedor">
-                <p class="materia">DESARROLLO WEB / GRUPO 3</p>
+                <p class="materia">FUNDAMENTOS DE SISTEMAS WEB / GRUPO 3</p>
                 <h1 id="titulo">Diseñar primero para móvil</h1>
-                <p class="introduccion">Empieza con el contenido esencial en una columna. Cuando la ventana tenga más espacio, reorganiza los mismos bloques.</p>
+                <p class="introduccion">Empieza con el contenido esencial en una columna. Cuando la ventana tenga más
+                    espacio, reorganiza los mismos bloques.</p>
                 <a class="boton" href="#practica">Ver la práctica</a>
             </div>
         </section>
@@ -31,6 +34,12 @@
         <section class="contenedor seccion" id="principios">
             <h2>Principios de Mobile First</h2>
             <p class="entradilla">Cambia el ancho de la ventana para ver cómo se acomodan estas tres tarjetas.</p>
+            <p class="indicador">
+                <strong>Distribución actual:</strong>
+                <span class="estado-movil">una columna</span>
+                <span class="estado-intermedio">dos columnas</span>
+                <span class="estado-amplio">tres columnas</span>
+            </p>
             <div class="tarjetas">
                 <article class="tarjeta">
                     <h3>Priorizar el contenido</h3>
@@ -52,8 +61,9 @@
                 <h2>Cómo cambia la página</h2>
                 <ul class="rangos">
                     <li><strong>Menos de 640 px.</strong> Las tarjetas se apilan en una columna.</li>
-                    <li><strong>Desde 640 px.</strong> Dos tarjetas caben arriba y la tercera pasa a otra fila.</li>
-                    <li><strong>Desde 1.024 px.</strong> Las tres tarjetas caben en la misma fila.</li>
+                    <li><strong>Desde 640 px y antes de 1024 px.</strong> Se muestran dos tarjetas en la primera fila y
+                        una en la siguiente.</li>
+                    <li><strong>Desde 1024 px.</strong> Las tres tarjetas se muestran en la misma fila.</li>
                 </ul>
                 <a class="boton" href="#principios">Volver a las tarjetas</a>
             </div>
@@ -79,4 +89,5 @@
         </div>
     </footer>
 </body>
+
 </html>
