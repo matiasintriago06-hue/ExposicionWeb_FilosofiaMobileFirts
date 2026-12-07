@@ -54,9 +54,37 @@ nav a:hover,
     text-decoration: underline;
 }
 
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 16px;
+    margin-top: 6px;
+}
+
+nav a {
+    margin-right: 0;
+}
+
 a:focus-visible {
     outline: 3px solid currentColor;
     outline-offset: 4px;
+}
+
+.salto {
+    position: absolute;
+    top: -60px;
+    left: 12px;
+    padding: 10px 14px;
+    background-color: white;
+    color: #142c47;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    z-index: 10;
+}
+
+.salto:focus {
+    top: 12px;
 }
 
 .portada {
@@ -178,6 +206,10 @@ h2 {
         display: flex;
         align-items: center;
         justify-content: space-between;
+    }
+
+    nav {
+        margin-top: 0;
     }
 
     h1 {
