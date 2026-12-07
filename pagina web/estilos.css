@@ -283,3 +283,40 @@ h2 {
         width: 48%;
     }
 }
+
+/* Base móvil: esquema en una sola columna compacta. */
+.boceto-movil {
+    max-width: 340px;
+    margin: 0 auto;
+    padding: 14px;
+    background-color: white;
+    border: 2px dashed #2678b5;
+    border-radius: 10px;
+}
+
+.bloque-boceto {
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    background-color: #f5f8fc;
+    border: 1px solid #cbdbea;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.bloque-boceto:last-child {
+    margin-bottom: 0;
+}
+
+.bloque-principal {
+    padding: 20px 14px;
+    background-color: #dcecfb;
+    border-color: #9dc5e6;
+}
+
+@media (min-width: 640px) {
+    .boceto-movil {
+        max-width: 380px;
+    }
+}
