@@ -54,6 +54,17 @@ nav a:hover,
     text-decoration: underline;
 }
 
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 16px;
+    margin-top: 6px;
+}
+
+nav a {
+    margin-right: 0;
+}
+
 a:focus-visible {
     outline: 3px solid currentColor;
     outline-offset: 4px;
@@ -195,6 +206,10 @@ h2 {
         display: flex;
         align-items: center;
         justify-content: space-between;
+    }
+
+    nav {
+        margin-top: 0;
     }
 
     h1 {
