@@ -59,6 +59,23 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
+.salto {
+    position: absolute;
+    top: -60px;
+    left: 12px;
+    padding: 10px 14px;
+    background-color: white;
+    color: #142c47;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    z-index: 10;
+}
+
+.salto:focus {
+    top: 12px;
+}
+
 .portada {
     padding: 38px 0;
     background-color: #dcecfb;
