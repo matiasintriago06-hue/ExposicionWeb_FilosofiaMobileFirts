@@ -257,3 +257,29 @@ h2 {
         display: inline;
     }
 }
+
+/* Base móvil: columnas de comparación apiladas. */
+.comparativa {
+    display: flex;
+    flex-direction: column;
+}
+
+.lista-comparativa {
+    padding-left: 20px;
+    margin: 8px 0 0;
+}
+
+.lista-comparativa li {
+    margin-bottom: 6px;
+}
+
+@media (min-width: 640px) {
+    .comparativa {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .comparativa .tarjeta {
+        width: 48%;
+    }
+}
